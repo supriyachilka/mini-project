@@ -96,10 +96,10 @@ Test set: **175 complaints (35 per category)**. Model: `openai/gpt-oss-120b` via
 
 <div align="center">
 
-![Accuracy vs Cost](assets/cost_accuracy_chart.png)
+![Accuracy vs Cost](asset/cost_accuracy_chart.png)
 *Figure 1. Accuracy vs. average token cost. Self-consistency spends the most and scores the lowest.*
 
-![Confusion Matrix](assets/confusion_matrix_fewshot.png)
+![Confusion Matrix](asset/confusion_matrix_fewshot.png)
 *Figure 2. Confusion matrix for few-shot prompting (rows: true label, columns: predicted).*
 
 </div>
